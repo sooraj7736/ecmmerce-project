@@ -1,0 +1,8 @@
+<div class="container d-flex justify-content-around flex-wrap">
+  @for (item of products; track item.id) {
+    <app-card [product]="item" class="my-5"></app-card>
+}
+@empty {
+    <p>No products found</p>
+}
+</div>
